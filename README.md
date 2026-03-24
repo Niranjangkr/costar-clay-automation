@@ -62,4 +62,4 @@ Updates will be indicated by revising the **Effective Date** at the top of this 
 
 If you have any questions about this Privacy Policy or the Extension, please contact:
 
-**Email:** info@cubiktech.com
+**Email:** info.cubiktech@gmail.com
